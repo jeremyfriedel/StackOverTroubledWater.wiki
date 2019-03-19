@@ -10,7 +10,7 @@ Stack Over Troubled Water, a Stack Overflow clone, is a question and answer site
 
 
 
-### 2. New account creation, login, and guest/demo login (3/26/2019, 1 days)
+### 2. New account creation, login, and guest/demo login (3/26/2019, 1 day)
 
   + Users can sign up, sign in, log out
 
