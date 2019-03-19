@@ -11,8 +11,8 @@ Stack Over Troubled Water, a Stack Overflow clone, is a question and answer site
 
 ### 3. Questions (3/28/2019, 2 days)
   + Logged in users can create questions
-  + Users can view a list of their questions
-  + Logged in users can edit existing questions
+  + Users can view a list of their own questions
+  + Logged in users can edit there existing questions
 
 ### 4. Answers (3/30/2019, 2 days)
   + Logged in users can post an answer to a question
