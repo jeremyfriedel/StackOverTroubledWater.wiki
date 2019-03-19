@@ -56,7 +56,9 @@ Stack Over Troubled Water, a Stack Overflow clone, is a question and answer site
 
 ### 7. Categories (4/3/2019, 2 days)
 
-  + Questions are posted in categories, and top and most recent question in categories is viewable.
+  + Questions are posted in categories. 
+
+  + Top and most recent question in categories is viewable.
 
 
 
@@ -68,7 +70,7 @@ Stack Over Troubled Water, a Stack Overflow clone, is a question and answer site
 
 ### 9. Polymorphic Up/Down Votes: Questions, Answers, Comments (4/6/2019, 1 day)
 
-  + Users can upvote comments, questions
+  + Users can vote on comments, questions, answers
 
   + Users can comment on a comment
 
