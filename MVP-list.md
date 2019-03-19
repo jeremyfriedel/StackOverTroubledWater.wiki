@@ -70,7 +70,7 @@ Stack Over Troubled Water, a Stack Overflow clone, is a question and answer site
 
 ### 9. Polymorphic Up/Down Votes: Questions, Answers, Comments (4/6/2019, 1 day)
 
-  + Users can vote on comments, questions, answers
+  + Users can vote on comments, questions, and answers
 
   + Users can comment on a comment
 
