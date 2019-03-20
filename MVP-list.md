@@ -69,6 +69,9 @@ Stack Over Troubled Water, a Stack Overflow clone, is a question and answer site
   + Logged in users can post an answer to a question
 
 
+### 5. Voting (3/30/2019, 2 days)
+
+
 
   + Logged in users can 'upvote' or 'downvote' answers
 
@@ -82,7 +85,7 @@ Stack Over Troubled Water, a Stack Overflow clone, is a question and answer site
 
 
 
-### 5. Search (3/31/2019, 1 days)
+### 6. Search (3/31/2019, 1 days)
 
 
 
@@ -94,7 +97,7 @@ Stack Over Troubled Water, a Stack Overflow clone, is a question and answer site
 
 
 
-### 6. Production README (4/1/2019, 0.5 days)
+### 7. Production README (4/1/2019, 0.5 days)
 
 
 
@@ -110,7 +113,7 @@ Stack Over Troubled Water, a Stack Overflow clone, is a question and answer site
 
 
 
-### 7. Categories (4/3/2019, 2 days)
+### 8. Categories (4/3/2019, 2 days)
 
 
 
@@ -126,7 +129,7 @@ Stack Over Troubled Water, a Stack Overflow clone, is a question and answer site
 
 
 
-### 8. Comment (4/5/2019, 2 days)
+### 9. Comment (4/5/2019, 2 days)
 
 
 
@@ -138,7 +141,7 @@ Stack Over Troubled Water, a Stack Overflow clone, is a question and answer site
 
 
 
-### 9. Polymorphic Up/Down Votes: Questions, Answers, Comments (4/6/2019, 1 day)
+### 10. Polymorphic Up/Down Votes: Questions, Answers, Comments (4/6/2019, 1 day)
 
 
 
@@ -154,7 +157,7 @@ Stack Over Troubled Water, a Stack Overflow clone, is a question and answer site
 
 
 
-### 10. Code Snippets in Answers
+### 11. Code Snippets in Answers
 
   + Snippets of code feature included in questions and answers
 
@@ -176,7 +179,7 @@ Stack Over Troubled Water, a Stack Overflow clone, is a question and answer site
 
 
 
-### 11. Search Users
+### 12. Search Users
 
 
 
