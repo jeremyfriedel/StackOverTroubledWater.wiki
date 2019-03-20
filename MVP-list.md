@@ -69,7 +69,7 @@ Stack Over Troubled Water, a Stack Overflow clone, is a question and answer site
   + Logged in users can post an answer to a question
 
 
-### 5. Voting (3/30/2019, 2 days)
+### 5. Voting (3/30/2019, 0.5 days)
 
 
 
