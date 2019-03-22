@@ -64,7 +64,6 @@
     questionFormBody: ["Question body cannot be blank"],
     questionFormTitle: ["Question title cannot be blank"],
     answerForm: ["Answer body cannot be blank"],
-
   },
   session: { currentUserId: 42 }
 }
