@@ -6,16 +6,16 @@
     questions: {
       1: {
         id: 1,
-        title: "fly?",
-        body: "how can i fly?",
+        title: "Fly?",
+        body: "How can i fly?",
         authorId: 1,
         answerId: [2]
 
       },
       2: {
         id: 2,
-        title: "red?",
-        body: "what is red?",
+        title: "Red?",
+        body: "What is red?",
         authorId: 2,
         answerId: [1]
       },
@@ -23,7 +23,7 @@
     answers: {
       1: {
         id: 1,
-        body: "jump",
+        body: "Jump",
         questionId: 1,
         authorId: 2,
         likerIds: [1, 2],
@@ -31,7 +31,7 @@
       },
       2: {
         id: 2,
-        body: "a color",
+        body: "A color",
         questionId: 2,
         authorId: 2,
         likerIds: [],
