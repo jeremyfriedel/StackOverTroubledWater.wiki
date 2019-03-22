@@ -24,7 +24,7 @@
         id: 1,
         body: "Jump",
         questionId: 1,
-        authorId: 2,
+        authorId: 4,
         likerIds: [1, 2],
         dislikerIds: []
       },
