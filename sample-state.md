@@ -7,7 +7,7 @@
       1: {
         id: 1,
         title: "fly?",
-        body: "how can i fly",
+        body: "how can i fly?",
         authorId: 1,
         answerId: [2]
 
@@ -15,7 +15,7 @@
       2: {
         id: 2,
         title: "red?",
-        body: "what is red",
+        body: "what is red?",
         authorId: 2,
         answerId: [1]
       },
