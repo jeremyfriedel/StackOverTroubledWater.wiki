@@ -26,13 +26,13 @@
         questionId: 1,
         authorId: 2,
         likerIds: [1, 2],
-        dislikerIds: [1, 2]
+        dislikerIds: []
       },
       2: {
         id: 2,
         body: "A color",
         questionId: 2,
-        authorId: 2,
+        authorId: 3,
         likerIds: [],
         dislikerIds: [1, 2]
       },
