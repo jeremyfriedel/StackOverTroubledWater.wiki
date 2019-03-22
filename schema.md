@@ -37,7 +37,6 @@
 | `body`               | string    | not null                       |
 | `question_id`        | datetime  | not null, indexed, foreign key |
 | `author_id`          | integer   | not null, indexed, foreign key |
-| `score`              | integer   | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
@@ -52,8 +51,9 @@
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
+| `type`            | boolean   | not null                       |
 | `user_id`         | integer   | not null, indexed, foreign key |
-| `answer_id`       | integer  | not null, indexed, foreign key  |             
+| `answer_id`       | integer   | not null, indexed, foreign key |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
