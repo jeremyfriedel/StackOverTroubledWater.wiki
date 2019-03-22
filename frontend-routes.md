@@ -24,7 +24,7 @@ The following routes, defined in `App`, will render components between `NavBar` 
     + `AnswerShow`
 + `/Questions/:questionsId/edit`
   + `QuestionsForm`
-+ `/question/:questionsId/new`
++ `/question/:questionId/new`
   + `AnswersForm`
 + `/question/:questionsId/:answerId/edit`
   + `AnswersForm`
