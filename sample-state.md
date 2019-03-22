@@ -41,7 +41,7 @@
     users: {
       1: {
         id: 1,
-        username: "bread",
+        username: "wise_programming",
         authoredQuestionIds: [1, 2],
         authoredAnswerIds: [2],
         likedAnswerIds: [1],
@@ -49,7 +49,7 @@
       },
       2: {
         id: 2,
-        username: "corn",
+        username: "helpful_engineer",
         authoredQuestionIds: [1],
         authoredAnswerIds: [2],
         likedAnswerIds: [1, 2],
