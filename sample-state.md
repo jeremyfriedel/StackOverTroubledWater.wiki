@@ -44,7 +44,7 @@
         authoredQuestionIds: [1, 2],
         authoredAnswerIds: [2],
         likedAnswerIds: [1],
-        dislikedAnswerIds: []
+        dislikedAnswerIds: [2]
       },
       2: {
         id: 2,
@@ -52,7 +52,7 @@
         authoredQuestionIds: [1],
         authoredAnswerIds: [2],
         likedAnswerIds: [1, 2],
-        dislikedAnswerIds: []
+        dislikedAnswerIds: [2]
       }
     }
   },
