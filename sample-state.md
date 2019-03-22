@@ -10,7 +10,6 @@
         body: "How can i fly?",
         authorId: 1,
         answerId: [2]
-
       },
       2: {
         id: 2,
