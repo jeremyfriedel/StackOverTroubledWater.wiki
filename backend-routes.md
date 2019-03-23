@@ -21,11 +21,11 @@
 + `DELETE /api/questions/:id` - remove a question
 
 ### `answers`
-+ `GET /api/:answers_id/` - returns answers
-+ `GET /api/:answers_id/:id` - returns answer
++ `GET /api/answers/` - returns answers
++ `GET /api/answers/:id` - returns answer
 + `POST /api/answers/` - creates a answer
-+ `PATCH /api/:answers_id/:id` - edit a answer
-+ `DELETE /api/:answers_id/:id` - remove a answer
++ `PATCH /api/answers/:id` - edit a answer
++ `DELETE /api/answers/:id` - remove a answer
 
 
 
