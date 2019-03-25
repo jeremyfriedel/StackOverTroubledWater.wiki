@@ -33,6 +33,6 @@
 + `POST /api/answers/:id/likes` - like a answer
 + `DELETE /api/answers/:id/likes` - unlike a answer
 + `POST /api/answers/:id/dislikes` - dislike an answer
-+ `DELETE /api/answer/:id/likes` - undislike an answer
++ `DELETE /api/answer/:id/dislikes` - undislike an answer
 
 
