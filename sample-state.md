@@ -10,6 +10,7 @@
         body: "How can i fly?",
         authorId: 1,
         answerId: [2]
+        voteTotal: 22
       },
       2: {
         id: 2,
@@ -17,6 +18,7 @@
         body: "What is red?",
         authorId: 2,
         answerId: [1]
+        voteTotal: 43
       },
     },
     answers: {
@@ -27,6 +29,7 @@
         authorId: 4,
         likerIds: [1, 2],
         dislikerIds: []
+        voteTotal: 63
       },
       2: {
         id: 2,
@@ -35,6 +38,7 @@
         authorId: 3,
         likerIds: [],
         dislikerIds: [1, 2]
+        voteTotal: 27
       },
     },
     users: {
