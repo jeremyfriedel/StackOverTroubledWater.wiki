@@ -8,6 +8,7 @@
 
 ### `users`
 + `POST /api/users` - sign up
++ `PATCH /api/users/:id` - change user info
 
 ### `session`
 + `POST /api/session` - log in
@@ -30,8 +31,7 @@
 
 ### `likes`
 + `POST /api/answers/:id/likes` - like a answer
-+ `DELETE /api/answers/:id/likes` - unlike a answer
++ `DELETE /api/answers/:id/likes` - unlike or undislike a answer
 + `POST /api/answers/:id/dislikes` - dislike an answer
-+ `DELETE /api/answer/:id/dislikes` - undislike an answer
 
 
