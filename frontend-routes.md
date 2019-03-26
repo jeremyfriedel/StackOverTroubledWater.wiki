@@ -10,6 +10,8 @@ The following routes, defined in `App`, will render components between `NavBar` 
 
 + `/`
   + `Home`
++ `/search`
+  + `Search`
 + `/login`
   + `SessionForm`
 + `/signup`
@@ -21,10 +23,6 @@ The following routes, defined in `App`, will render components between `NavBar` 
   + `QuestionsForm`
 + `/Questions/:questionsId`
   + `QuestionsShow`
+    + `QuestionsForm`
     + `AnswerShow`
-+ `/Questions/:questionsId/edit`
-  + `QuestionsForm`
-+ `/question/:questionId/new`
-  + `AnswersForm`
-+ `/question/:questionsId/:answerId/edit`
-  + `AnswersForm`
+    + `AnswersForm`
