@@ -57,7 +57,7 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-// type indicates like or dislike
+*  type indicates like or dislike
 
 + `user_id` references `users`  
 + `answer_id` references `answers`
