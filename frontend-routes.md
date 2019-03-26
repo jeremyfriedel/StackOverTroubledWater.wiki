@@ -2,7 +2,7 @@
 Our components are organized as follows:
 + `Root`
   + `App`
-    + `NavBar`
+    + `NavBar (including search bar)`
     + (switch component)
     + `Footer`
 
